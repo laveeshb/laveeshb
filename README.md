@@ -15,7 +15,7 @@ When I'm not debugging production, I tinker with open source projects around Azu
 | [logicapps-mcp](https://github.com/laveeshb/logicapps-mcp) | MCP server for Azure Logic Apps |
 | [azure-functions-sqs-extension](https://github.com/laveeshb/azure-functions-sqs-extension) | Multi-language Azure Functions bindings for Amazon SQS |
 | [azure-functions-go-worker](https://github.com/laveeshb/azure-functions-go-worker) | Azure Functions worker for Go language |
-| [krakenly](https://github.com/laveeshb/krakenly) | A fully local, privacy-focused AI assistant that runs entirely on your machine |
+| [krakenly](https://github.com/krakenly/krakenly) | A fully local, privacy-focused AI assistant that runs entirely on your machine |
 
 ---
 
