@@ -13,9 +13,8 @@ When I'm not debugging production, I tinker with open source projects around Azu
 | Project | Description |
 |---------|-------------|
 | [logicapps-mcp](https://github.com/laveeshb/logicapps-mcp) | MCP server for Azure Logic Apps |
-| [azure-functions-sqs-extension](https://github.com/laveeshb/azure-functions-sqs-extension) | Multi-language Azure Functions bindings for Amazon SQS |
-| [azure-functions-go-worker](https://github.com/laveeshb/azure-functions-go-worker) | Azure Functions worker for Go language |
-| [krakenly](https://github.com/krakenly/krakenly) | A fully local, privacy-focused AI assistant that runs entirely on your machine |
+| [atlas](https://github.com/laveeshb/atlas) | Sysinternals but with AI. MCP server for Windows system investigations. |
+| [linux-kernel-internals](https://github.com/laveeshb/linux-kernel-internals) | Documentation of Linux kernel design decisions, internals, and rationale |
 
 ---
 
