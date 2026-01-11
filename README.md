@@ -1,10 +1,6 @@
 # Hi, I'm Laveesh 👋
 
-**Software Architect at Microsoft** — building distributed systems at scale.
-
-I work on Azure Logic Apps and AI platform, designing cloud infrastructure that (hopefully) doesn't fall over. Previously worked on Azure Resource Manager — the layer behind every deployment you've ever clicked "Create" on in Azure.
-
-When I'm not debugging production, I tinker with open source projects around Azure extensibility and local-first AI.
+Poking at kernels. Shipping clouds. Teaching machines.
 
 ---
 
@@ -15,18 +11,6 @@ When I'm not debugging production, I tinker with open source projects around Azu
 | [logicapps-mcp](https://github.com/laveeshb/logicapps-mcp) | MCP server for Azure Logic Apps |
 | [atlas](https://github.com/laveeshb/atlas) | Sysinternals but with AI. MCP server for Windows system investigations. |
 | [linux-kernel-internals](https://github.com/laveeshb/linux-kernel-internals) | Documentation of Linux kernel design decisions, internals, and rationale |
-
----
-
-### 📝 Recent Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [Python Support for Azure Functions SQS Extension](https://laveeshbansal.com/blog/2025/12/azure-functions-sqs-python-support/)
-- [Building Azure Functions in Go](https://laveeshbansal.com/blog/2025/12/azure-functions-go-worker/)
-- [What's New in Logic Apps MCP v0.2: Debugging Tools](https://laveeshbansal.com/blog/2025/12/logic-apps-mcp-debugging-tools/)
-<!-- BLOG-POST-LIST:END -->
-
-➡️ [More posts on my blog](https://laveeshbansal.com/blog/)
 
 ---
 
