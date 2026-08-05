@@ -16,6 +16,7 @@ Poking at kernels. Shipping clouds. Teaching machines.
 
 ### 🔗 Connect
 
-[![Website](https://img.shields.io/badge/Website-laveeshbansal.com-blue?style=flat-square)](https://laveeshbansal.com)
+[![Website](https://img.shields.io/badge/Website-laveeshb.com-blue?style=flat-square)](https://laveeshb.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-laveeshb-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/laveeshb)
 [![GitHub](https://img.shields.io/badge/GitHub-laveeshb-181717?style=flat-square&logo=github)](https://github.com/laveeshb)
+
