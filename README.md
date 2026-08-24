@@ -8,8 +8,6 @@ Poking at kernels. Shipping clouds. Teaching machines.
 
 | Project | Description |
 |---------|-------------|
-| [logicapps-mcp](https://github.com/laveeshb/logicapps-mcp) | MCP server for Azure Logic Apps |
-| [atlas](https://github.com/laveeshb/atlas) | Sysinternals but with AI. MCP server for Windows system investigations. |
 | [linux-kernel-internals](https://github.com/laveeshb/linux-kernel-internals) | Documentation of Linux kernel design decisions, internals, and rationale |
 
 ---
